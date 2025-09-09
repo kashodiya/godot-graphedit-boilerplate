@@ -1,0 +1,40 @@
+
+
+[gd_resource type="Theme" format=3 uid="uid://c8yvxjl5cjvqm"]
+
+[resource]
+GraphNode/colors/close_color = Color(0.8, 0.2, 0.2, 1)
+GraphNode/colors/title_color = Color(1, 1, 1, 1)
+GraphNode/constants/close_offset = 24
+GraphNode/constants/port_offset = 6
+GraphNode/constants/separation = 8
+GraphNode/constants/title_offset = 26
+GraphNode/font_sizes/title_font_size = 20
+GraphNode/styles/frame = null
+GraphNode/styles/selected_frame = null
+GraphNode/styles/slot = null
+GraphEdit/colors/activity = Color(1, 1, 1, 1)
+GraphEdit/colors/grid_major = Color(1, 1, 1, 0.15)
+GraphEdit/colors/grid_minor = Color(1, 1, 1, 0.07)
+GraphEdit/colors/selection_fill = Color(0.2, 0.4, 0.8, 0.3)
+GraphEdit/colors/selection_stroke = Color(0.2, 0.4, 0.8, 0.8)
+GraphEdit/constants/bezier_len_neg = 160
+GraphEdit/constants/bezier_len_pos = 80
+GraphEdit/constants/port_grab_distance_horizontal = 32
+GraphEdit/constants/port_grab_distance_vertical = 32
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+Button/colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/font_sizes/font_size = 18
+Button/styles/disabled = null
+Button/styles/focus = null
+Button/styles/hover = null
+Button/styles/normal = null
+Button/styles/pressed = null
+Label/font_sizes/font_size = 16
+LineEdit/font_sizes/font_size = 16
+OptionButton/font_sizes/font_size = 16
+
